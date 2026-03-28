@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Adventure — 100 Levels</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <div>
+        <h1>Snake Adventure</h1>
+        <p>100 levels, growing speed, obstacles, and a fresh theme every stage.</p>
+      </div>
+      <div class="status-panel">
+        <div class="stat"><span>Level</span><strong id="levelValue">1</strong></div>
+        <div class="stat"><span>Score</span><strong id="scoreValue">0</strong></div>
+        <div class="stat"><span>Stage</span><strong id="stageValue">Beginner</strong></div>
+        <div class="stat"><span>Target</span><strong id="targetValue">3</strong></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="canvas-wrap">
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div class="overlay hidden" id="overlay">
+          <div class="overlay-content">
+            <h2 id="overlayTitle">Snake Adventure</h2>
+            <p id="overlayText">Use arrow keys or WASD to move. Eat food, avoid walls, obstacles, and yourself.</p>
+            <button id="primaryButton" class="big-button">Start Game</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="controls-panel">
+        <div class="panel-block">
+          <h2>Controls</h2>
+          <ul>
+            <li><strong>Arrow keys</strong> or <strong>WASD</strong> — move</li>
+            <li><strong>Space</strong> — pause / resume</li>
+            <li><strong>R</strong> — restart</li>
+          </ul>
+        </div>
+
+        <div class="panel-block">
+          <h2>Game Tips</h2>
+          <ul>
+            <li>Each level requires 3 apples to complete.</li>
+            <li>Speed increases each level.</li>
+            <li>Obstacles appear as you advance.</li>
+            <li>Finish level 100 to unlock the final victory.</li>
+          </ul>
+        </div>
+
+        <div class="panel-block actions">
+          <button id="pauseButton">Pause</button>
+          <button id="restartButton">Restart</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
